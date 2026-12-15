@@ -15,7 +15,7 @@ Capture each by running the command in Discord and cropping to the reply/embed.
 
 | Path | Capture |
 |---|---|
-| `www/site/img/screenshots/deck-example.png` | `/deck <code>` output |
+| `www/site/img/screenshots/deck_example.png` (with collection sync: missing cards marked) | `/deck <code>` output |
 | `www/site/img/screenshots/deckanalyze-example.png` | `/deckanalyze <code>` output |
 | `www/site/img/screenshots/deckimage-example.png` | `/deckimage <code>` output |
 | `www/site/img/screenshots/card-example.png` | `/card <name>` output |
